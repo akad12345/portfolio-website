@@ -1,75 +1,52 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <title>HOME PAGE</title>
-  <link rel="stylesheet" href="main.css" media="screen">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
-  <link rel="stylesheet" href="mobile.css" media="screen and (max-width: 800px)">
-  
-  <link rel="stylesheet" href="desktop.css" media="screen and (min-width: 800px)">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Victor Ekpang — software engineering student building web, mobile and database applications. Explore projects, skills and contact details.">
+<meta name="theme-color" content="#0b1120">
+<title>Victor Ekpang | Software Engineer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="portfolio.css">
+<script defer src="portfolio.js"></script>
 </head>
 <body>
-  <div class="main">
-    <div class="navbar">
-
-      <input type="checkbox" id="menu-toggle" >
-
-    
-      <label for="menu-toggle" class="hamburger-menu">&#9776;</label>
-
-   
-      <img src="pics/logo2.png" class="logo" alt="My Logo" >
-
-
-      <div class="menu-overlay">
-        <label for="menu-toggle" class="close-menu">&times;</label>
-        <ul>
-          <li><a href="index.html">HOME</a></li>
-          <li><a href="project.html">PROJECT</a></li>
-          <li><a href="contact.html">CONTACT</a></li>
-          <li><a href="videoDemo.html">VIDEO DEMO</a></li>
-          <li><a href="sitereport.html">SITE REPORT</a></li>
-        </ul>
-      </div>
-    </div>
-
-    <div class="info">
-      <div class="text">
-        <h3>Hi, I'm <span>Victor</span>.</h3>
-        <h1>A <span>W</span>EB <span>D</span>ESIGNER</h1>
-        <h4>
-         and developer from Nigeria<br>
-          I am passionate with a keen eye for design<br>
-          and functionality...
-          <br>
-            I turn ideas into designs and designs into experiences.<br> Clean, functional, and made with a little bit of <br>
-             love (and caffeine). <span> <i class="fas fa-coffee"></i></span>
-        </h4>
-
-        <div class="social-icons-index">
-            <a href="https://www.facebook.com/yourprofile" target="_blank">
-                <i class="fab fa-facebook-f"></i>
-            </a>
-            <a href="https://www.twitter.com/yourprofile" target="_blank">
-                <i class="fab fa-twitter"></i>
-            </a>
-            <a href="https://www.instagram.com/yourprofile" target="_blank">
-                <i class="fab fa-instagram"></i>
-            </a>
-           
-        </div>
-        
-        <a href="contact.html">Hire me</a>
-
-       
-
-      </div>
-      <div class="image">
-        <img src="pics/profile.jpg" alt="profile picture">
-      </div>
-    </div>
-  </div>
-</body>
-</html>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+ <div class="wrap nav-row"><a class="wordmark" href="#home" aria-label="Victor Ekpang home">VE<span>.</span></a>
+ <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-navigation" aria-label="Toggle navigation"><span></span><span></span><span></span></button>
+ <nav id="main-navigation" class="navigation" aria-label="Main navigation"><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a><a class="nav-cv" href="cv.html">View CV ↗</a></nav></div>
+</header>
+<main id="main">
+<section id="home" class="hero wrap">
+ <div class="hero-copy"><div class="eyebrow"><span class="status-dot"></span> Software Engineering · London, UK</div>
+ <h1>Building digital experiences <em>that make an impact.</em></h1>
+ <p class="hero-lead">I'm <strong>Victor Ekpang</strong>, a final-year BSc Software Engineering student at the University of Northampton. I build practical web and mobile applications, from interfaces to databases and application logic.</p>
+ <div class="cta-row"><a class="button primary" href="#projects">Explore my work <span aria-hidden="true">↗</span></a><a class="button secondary" href="cv.html">View my CV</a></div>
+ <div class="hero-social"><a href="https://github.com/akad12345" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a href="mailto:victorekpang02@gmail.com">Email ↗</a></div>
+ </div>
+ <div class="portrait-panel"><div class="portrait-frame"><img src="profile.jpg" alt="Portrait of Victor Ekpang" loading="eager"></div><div class="portrait-caption"><span>SOFTWARE ENGINEERING</span><strong>Designing. Building. Improving.</strong></div></div>
+</section>
+<section id="about" class="section section-alt"><div class="wrap section-grid"><div><span class="section-kicker">01 / About</span><h2>Curiosity meets <em>code.</em></h2></div><div class="section-body"><p>I enjoy turning a problem into a working product. My university work has involved front-end development, mobile apps, object-oriented programming and relational databases.</p><p>I am developing my skills through hands-on projects and am interested in opportunities where I can contribute, collaborate and keep learning as a software engineer.</p><div class="quick-facts"><div><strong>BSc</strong><span>Software Engineering</span></div><div><strong>2027</strong><span>Expected graduation</span></div><div><strong>UK</strong><span>London based</span></div></div></div></div></section>
+<section id="skills" class="section"><div class="wrap"><div class="section-head"><span class="section-kicker">02 / Toolkit</span><h2>Skills & technologies</h2><p>Technologies I've worked with through coursework and personal development.</p></div>
+ <div class="skills-grid"><article class="skill-group"><div class="skill-icon" aria-hidden="true">⌘</div><h3>Frontend</h3><p>Building structured, responsive and accessible interfaces.</p><div class="tags"><span>HTML5</span><span>CSS3</span><span>JavaScript</span></div></article>
+ <article class="skill-group"><div class="skill-icon" aria-hidden="true">{ }</div><h3>Programming</h3><p>Application logic, object-oriented fundamentals and problem solving.</p><div class="tags"><span>Java</span><span>Python</span><span>Kotlin</span></div></article>
+ <article class="skill-group"><div class="skill-icon" aria-hidden="true">▤</div><h3>Data & tools</h3><p>Working with relational databases and development workflows.</p><div class="tags"><span>SQL</span><span>SQLite</span><span>MySQL</span><span>Git</span><span>GitHub</span></div></article></div></div></section>
+<section id="projects" class="section section-alt"><div class="wrap"><div class="section-head"><span class="section-kicker">03 / Selected work</span><h2>Projects I've worked on</h2><p>A selection of academic work and ongoing builds. Work-in-progress projects are clearly labelled.</p></div>
+ <div class="project-grid">
+ <article class="project-card"><div class="project-visual visual-care"><span class="visual-label">MOBILE / ANDROID</span><span class="visual-symbol" aria-hidden="true">✚</span></div><div class="project-content"><span class="project-status">University coursework</span><h3>CareLink</h3><p>A Kotlin/Jetpack Compose care-support app concept with role-based screens, login flows and local data storage.</p><div class="tags"><span>Kotlin</span><span>Jetpack Compose</span><span>SQLite</span></div><a href="https://github.com/akad12345?tab=repositories" target="_blank" rel="noopener noreferrer" aria-label="Explore repositories related to CareLink">Explore repositories ↗</a></div></article>
+ <article class="project-card"><div class="project-visual visual-book"><span class="visual-label">BOOKING / VALIDATION</span><span class="visual-symbol" aria-hidden="true">▦</span></div><div class="project-content"><span class="project-status ongoing">In development</span><h3>SlotBook</h3><p>A booking project exploring availability, booking rules and validation, with an emphasis on reliable software behaviour.</p><div class="tags"><span>Software design</span><span>Testing</span><span>Booking</span></div><a href="https://github.com/akad12345/slotbook" target="_blank" rel="noopener noreferrer">View GitHub repository ↗</a></div></article>
+ <article class="project-card"><div class="project-visual visual-web"><span class="visual-label">WEB / PORTFOLIO</span><span class="visual-symbol" aria-hidden="true">&lt;/&gt;</span></div><div class="project-content"><span class="project-status">Ongoing improvement</span><h3>Developer Portfolio</h3><p>A responsive personal website built with HTML, CSS and JavaScript to showcase technical skills and project work.</p><div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div><a href="https://github.com/akad12345/portfolio-website" target="_blank" rel="noopener noreferrer">View GitHub repository ↗</a></div></article>
+ </div><p class="projects-note">Project descriptions reflect development and coursework experience, not commercial deployment. <a href="https://github.com/akad12345?tab=repositories" target="_blank" rel="noopener noreferrer">Browse all GitHub repositories ↗</a></p>
+ </div></section>
+<section id="contact" class="section"><div class="wrap contact-grid"><div><span class="section-kicker">04 / Get in touch</span><h2>Have something in mind? <em>Let's talk.</em></h2><p>Interested in discussing an opportunity, collaboration or a project? Send a message using your email app, or contact me directly.</p><div class="contact-links"><a href="mailto:victorekpang02@gmail.com">victorekpang02@gmail.com ↗</a><a href="https://github.com/akad12345" target="_blank" rel="noopener noreferrer">github.com/akad12345 ↗</a></div></div>
+<form id="contact-form" class="contact-form"><h3>Send a message</h3><p class="form-note">This opens your email application with your message ready to send. No message is stored on this site.</p>
+<label for="contact-name">Your name</label><input id="contact-name" name="name" type="text" maxlength="100" autocomplete="name" placeholder="Your name" required>
+<label for="contact-email">Your email</label><input id="contact-email" name="email" type="email" maxlength="200" autocomplete="email" placeholder="you@example.com" required>
+<label for="contact-message">Your message</label><textarea id="contact-message" name="message" rows="5" maxlength="3000" placeholder="Tell me a little about your project or opportunity..." required></textarea>
+<button type="submit" class="button primary">Open email to send ↗</button><p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+</form></div></section>
+</main>
+<footer class="footer"><div class="wrap footer-inner"><span>© <span id="current-year">2026</span> Victor Ekpang</span><span>Built with HTML, CSS & JavaScript</span><a href="#home">Back to top ↑</a></div></footer>
+</body></html>
